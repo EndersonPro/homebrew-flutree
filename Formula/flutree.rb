@@ -5,13 +5,13 @@
 class Flutree < Formula
   desc "Manage Git worktrees for multi-package Flutter workflows."
   homepage "https://github.com/EndersonPro/flutree"
-  version "2.5.0"
+  version "2.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/EndersonPro/flutree/releases/download/v2.5.0/flutree-2.5.0-macos-arm64.tar.gz"
-      sha256 "640ad614be7ccacacb906577178a4971f1ac57f972f696b7a14f1da1037ffa6f"
+      url "https://github.com/EndersonPro/flutree/releases/download/v2.5.1/flutree-2.5.1-macos-arm64.tar.gz"
+      sha256 "9f36abfe6adb89a964a134ee9a8d38d2fb8fc56dd7b0e960637fff9b0af6edd2"
 
       define_method(:install) do
         bin.install "flutree"
@@ -21,15 +21,15 @@ class Flutree < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/EndersonPro/flutree/releases/download/v2.5.0/flutree-2.5.0-linux-amd64.tar.gz"
-      sha256 "c7f88131c9dcd8426dd95716c4524c780bd385e510e5606eeaa368d6cdd30c1e"
+      url "https://github.com/EndersonPro/flutree/releases/download/v2.5.1/flutree-2.5.1-linux-amd64.tar.gz"
+      sha256 "a1f7099b12e0c7b3411fbdff5b9a2e5d6fa88d62d0492c6b93d220cf116332e1"
       define_method(:install) do
         bin.install "flutree"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/EndersonPro/flutree/releases/download/v2.5.0/flutree-2.5.0-linux-arm64.tar.gz"
-      sha256 "ce9bb02bb32ef78f96cb3d69b9861c3d4a779fe9d81fbbd48f772b8036620506"
+      url "https://github.com/EndersonPro/flutree/releases/download/v2.5.1/flutree-2.5.1-linux-arm64.tar.gz"
+      sha256 "3332217dc655c7cad7ae32d9ff1ab2e65e557baad2f17e597e80b636cd4ad56f"
       define_method(:install) do
         bin.install "flutree"
       end
